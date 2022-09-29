@@ -5,3 +5,6 @@
 1. JPA 이론 공부 실전적용
 2. 알람 발송 기능 도전
 3. 동시성 이슈에 대해 고민해보기
+
+### Reference
+[알람에 관하여] https://techblog.woowahan.com/2669/
