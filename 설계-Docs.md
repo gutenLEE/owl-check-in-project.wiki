@@ -19,3 +19,39 @@
   1. 시간이 되면 참여 멤버에게 알람을 보낸다
   2. 인증 버튼을 클릭한다
   3. 인증 시간이 지나면 미참여자 리스트를 보여준다
+
+### 2022.10.07 ERD
+```mermaid
+erDiagram
+    MEMBER ||--o{ POST: is
+    POST || --o{ ROOM: is
+    ROOM ||--o{ CHECKIN: is
+    MEMBER ||--o{ ROOM: is
+    ROOM ||--o{ CHAT:is
+    CHAT {
+      string room_id
+      string sender_id
+      datetime message_time
+    }
+    MEMBER{
+      string id
+      string nickname
+    }
+    POST{
+      datetime post_time
+      string fine_description
+      string writer
+      string checkin_id
+    }
+    ROOM {
+      string title
+      string room_owner_id
+      string member_id
+    }
+    CHECKIN {
+      string checkin_id
+      datetime check_in_time
+      string participant_id
+      boolean success
+    }
+```
